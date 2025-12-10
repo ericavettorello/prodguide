@@ -1,0 +1,17 @@
+aiogram==3.4.1
+python-dotenv
+openai>=1.2.0
+pandas
+openpyxl
+pypdf
+faiss-cpu
+sentence-transformers
+chromadb
+sqlalchemy[asyncio]
+asyncpg
+pydantic
+pydantic-settings
+fastapi
+uvicorn
+python-multipart
+
